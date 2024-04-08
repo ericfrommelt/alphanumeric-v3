@@ -4,6 +4,7 @@
     <div class="hello__wrap">
       <div id="hello" class="introduction">Hello —</div>
     </div>
+    <!--  -->
     <p class="introduction">
       I’m a Design Technologist passionate about mixing storytelling and interaction design while bridging the gap between design and engineering teams. I design and prototype product experiences from mobile and web to 10ft and beyond — driven by positive user experiences, mastery of craft, and insatiable curiosity.</p>
     <div class="fluent">

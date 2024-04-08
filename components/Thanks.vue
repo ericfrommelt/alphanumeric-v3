@@ -2,7 +2,7 @@
   <section class="grid__wrapper thanks">
     <div class="section__block"></div>
     <p class="thanks__txt">
-      Thanks for your time.<br />Let’s chat about how I can help.
+      Thanks for your time.
     </p>
     <p class="thanks__txt">
       <span class="italic">Say hello—</span><br />

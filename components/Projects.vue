@@ -70,13 +70,12 @@
       <p class="project__role">Design + Development</p>
       <p class="project__description">I wanted to build a space where I could post small, isolated interaction design experiments on an ongoing basis.</p>
       <div class="project__button">
-        <a href="https://www.terminalindex.net/">View project</a>
+        <a href="https://terminalindex.vercel.app/">View project</a>
       </div>  
       <div class="tools">
         <div class="subsection__block"></div>
         <h5>Tools + technogy</h5>
         <ul class="tools__list">
-          <li>Vue</li>
           <li>Nuxt</li>
           <li>CSS</li>
           <li>GSAP</li>
